@@ -1,15 +1,10 @@
-[build-system]
-requires = ["hatchling"]
-build-backend = "hatchling.build"
-
-
 [project]
-name = "py_pushover_client"
-description = "A client package for the Pushover API"
+name = "py-pushover-client"
 version = "1.0.0.dev2"
-license = {file = "LICENSE"}
+description = "A client package for the Pushover API"
 readme = "README.md"
-requires-python = ">=3.7"
+requires-python = ">=3.12"
+license = {file = "LICENSE"}
 authors = [
   { name="Tim MacKay", email="simplytim42@gmail.com" },
 ]
@@ -18,7 +13,7 @@ classifiers = [
     "License :: OSI Approved :: MIT License",
 ]
 dependencies = [
-    "requests>=2.31.0",
+    "requests==2.31.0",
 ]
 
 
